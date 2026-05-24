@@ -148,10 +148,11 @@ I grew up loving stories — then spent years in engineering and networking chas
 
 I'm Zubair Khan — a football obsessive turned data analyst, using AI and visualisation tools to tell the stories the scoreline doesn't show.
 
-🔗 [linkedin.com/in/zubair-khan-22080753](https://www.linkedin.com/in/zubair-khan-22080753)
-📧 [Defensive Mid Newsletter](https://defensivemid-newsletter.beehiiv.com)
-📊 [Premier League xG Analysis](https://github.com/Zach-8/premier-league-2425-analysis)
-🏆 [UCL Finals Style Analysis](https://github.com/Zach-8/ucl-finals-style-analysis)
+🔗 
+[linkedin.com/in/zubair-khan-22080753](https://www.linkedin.com/in/zubair-khan-22080753)
+[Defensive Mid Newsletter](https://defensivemid-newsletter.beehiiv.com)
+[Premier League xG Analysis](https://github.com/Zach-8/premier-league-2425-analysis)
+[UCL Finals Style Analysis](https://github.com/Zach-8/ucl-finals-style-analysis)
 
 ---
 
