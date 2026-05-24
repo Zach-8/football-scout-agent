@@ -1,0 +1,6 @@
+groq
+requests
+pandas
+python-dotenv
+lxml
+html5lib
